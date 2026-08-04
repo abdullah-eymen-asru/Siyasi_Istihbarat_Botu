@@ -6,7 +6,7 @@ English:
 
 ---
 
-> 🤖 **Note:** This project's code was largely generated/developed with the help of **AI (Claude)**. While architectural decisions and configuration were made under human oversight, it is not recommended to deploy the source code to production without fully reviewing it first.
+> 🤖 **Note:** This project's code was largely generated/developed with the help of **AI**. While architectural decisions and configuration were made under human oversight, it is not recommended to deploy the source code to production without fully reviewing it first.
 
 ---
 

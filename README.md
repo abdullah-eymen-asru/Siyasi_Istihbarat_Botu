@@ -2,18 +2,17 @@ English:
 
 # 🛡️ WAR ROOM: Global Intelligence & Strategic Network
 
-[![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2)](#)
+
+![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
+![Status](https://img.shields.io/badge/Status-Operational-green) 
+![Security](https://img.shields.io/badge/Security-E2EE-blue)
+![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2)(#)
 
 ---
 
 > 🤖 **Note:** This project's code was largely generated/developed with the help of **AI (Claude)**. While architectural decisions and configuration were made under human oversight, it is not recommended to deploy the source code to production without fully reviewing it first.
 
 ---
-
-![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
-![Status](https://img.shields.io/badge/Status-Operational-green) 
-![Security](https://img.shields.io/badge/Security-E2EE-blue)
-
 **War Room** is an advanced intelligence simulation that autonomously gathers Open Source Intelligence (OSINT) data, performs strategic analysis via AI (Llama 3.3), and presents findings through an interactive encrypted dashboard.
 
 ---

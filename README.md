@@ -94,17 +94,19 @@ Türkçe:
 
 # Siyasi_Istihbarat_Botu
 
----
-
-> 🤖 **Not:** Bu projenin kodu büyük ölçüde **yapay zeka** yardımıyla üretilmiş/geliştirilmiştir. Mimari kararlar ve yapılandırma insan gözetiminde yapılsa da, kaynak kodun tamamını kullanmadan/gözden geçirmeden production ortamına almanız önerilmez.
-
----
 
 # 🛡️ SAVAŞ ODASI (War Room): Küresel İstihbarat & Strateji Ağı
 
 ![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
 ![Status](https://img.shields.io/badge/Status-Operational-green) 
 ![Encryption](https://img.shields.io/badge/Security-E2EE-blue)
+![AI](https://img.shields.io/badge/Kod-Yapay%20Zeka%20ile%20Üretilmiştir-8A2BE2)
+
+---
+
+> 🤖 **Not:** Bu projenin kodu büyük ölçüde **yapay zeka (Claude)** yardımıyla üretilmiş/geliştirilmiştir. Mimari kararlar ve yapılandırma insan gözetiminde yapılsa da, kaynak kodun tamamını kullanmadan/gözden geçirmeden production ortamına almanız önerilmez.
+
+---
 
 **Savaş Odası**, OSINT (Açık Kaynak İstihbaratı) verilerini otonom olarak toplayan, Yapay Zeka ile stratejik analiz yapan ve sonuçları interaktif bir dashboard üzerinden sunan gelişmiş bir istihbarat simülasyonudur.
 

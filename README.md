@@ -2,6 +2,14 @@ English:
 
 # 🛡️ WAR ROOM: Global Intelligence & Strategic Network
 
+[![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2?logo=openai&logoColor=white)](#-note-on-ai-usage)
+
+---
+
+> 🤖 **Note:** This project's code was largely generated/developed with the help of **AI (Claude)**. While architectural decisions and configuration were made under human oversight, it is not recommended to deploy the source code to production without fully reviewing it first.
+
+---
+
 ![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
 ![Status](https://img.shields.io/badge/Status-Operational-green) 
 ![Security](https://img.shields.io/badge/Security-E2EE-blue)
@@ -86,6 +94,12 @@ Disclaimer: This software is an OSINT tool developed for strategic analysis and 
 Türkçe:
 
 # Siyasi_Istihbarat_Botu
+
+---
+
+> 🤖 **Not:** Bu projenin kodu büyük ölçüde **yapay zeka** yardımıyla üretilmiş/geliştirilmiştir. Mimari kararlar ve yapılandırma insan gözetiminde yapılsa da, kaynak kodun tamamını kullanmadan/gözden geçirmeden production ortamına almanız önerilmez.
+
+---
 
 # 🛡️ SAVAŞ ODASI (War Room): Küresel İstihbarat & Strateji Ağı
 

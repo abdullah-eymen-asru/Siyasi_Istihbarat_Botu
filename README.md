@@ -6,7 +6,7 @@ English:
 ![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
 ![Status](https://img.shields.io/badge/Status-Operational-green) 
 ![Security](https://img.shields.io/badge/Security-E2EE-blue)
-![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2)(#)
+![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2)
 
 ---
 

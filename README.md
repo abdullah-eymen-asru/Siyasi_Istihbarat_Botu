@@ -1,12 +1,20 @@
-English:
+<div align="center">
 
 # 🛡️ WAR ROOM: Global Intelligence & Strategic Network
 
+**AI · Llama 3.3 · Global Intelligence · Strategic Network**
 
-![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
-![Status](https://img.shields.io/badge/Status-Operational-green) 
-![Security](https://img.shields.io/badge/Security-E2EE-blue)
-![AI](https://img.shields.io/badge/Code-AI%20Generated-8A2BE2)
+<p>
+  <img src="https://img.shields.io/badge/AI-Llama%203.3-purple?style=for-the-badge" alt="AI Llama 3.3">
+  <img src="https://img.shields.io/badge/Status-Operational-green?style=for-the-badge" alt="Status Operational">
+  <img src="https://img.shields.io/badge/Security-E2EE-blue?style=for-the-badge" alt="Security E2EE">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20Generated-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI Generated">
+</p>
+
+</div>
 
 ---
 
@@ -90,17 +98,23 @@ Disclaimer: This software is an OSINT tool developed for strategic analysis and 
 
 
 
-Türkçe:
+<div align="center">
 
-# Siyasi_Istihbarat_Botu
+# 🛡️ Siyasi_Istihbarat_Botu
 
+**SAVAŞ ODASI (War Room) · Küresel İstihbarat · Strateji Ağı**
 
-# 🛡️ SAVAŞ ODASI (War Room): Küresel İstihbarat & Strateji Ağı
+<p>
+  <img src="https://img.shields.io/badge/AI-Llama%203.3-purple?style=for-the-badge" alt="AI Llama 3.3">
+  <img src="https://img.shields.io/badge/Status-Operational-green?style=for-the-badge" alt="Status Operational">
+  <img src="https://img.shields.io/badge/Security-E2EE-blue?style=for-the-badge" alt="Security E2EE">
+</p>
 
-![AI](https://img.shields.io/badge/AI-Llama%203.3-purple) 
-![Status](https://img.shields.io/badge/Status-Operational-green) 
-![Encryption](https://img.shields.io/badge/Security-E2EE-blue)
-![AI](https://img.shields.io/badge/Kod-Yapay%20Zeka%20ile%20Üretilmiştir-8A2BE2)
+<p>
+  <img src="https://img.shields.io/badge/Kod-Yapay%20Zeka%20ile%20Üretilmiştir-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI Generated">
+</p>
+
+</div>
 
 ---
 

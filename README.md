@@ -2,7 +2,7 @@
 
 # 🛡️ WAR ROOM: Global Intelligence & Strategic Network
 
-**AI · Llama 3.3 · Global Intelligence · Strategic Network**
+**AI · Llama 3.3 · Groq API · Supabase · Brevo · Streamlit**
 
 <p>
   <img src="https://img.shields.io/badge/AI-Llama%203.3-purple?style=for-the-badge" alt="AI Llama 3.3">
@@ -11,10 +11,24 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/AI%20Generated-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI Generated">
+  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq API">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white" alt="Brevo">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+</p>
+
+<p>
+  <a href="https://siyasi-istihbarat-botu.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Application-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Application">
+  </a>
+  <img src="https://img.shields.io/badge/Code-AI%20Generated-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI Generated">
 </p>
 
 </div>
+
+---
+
+🌐 **Live Application:** [https://siyasi-istihbarat-botu.streamlit.app/](https://siyasi-istihbarat-botu.streamlit.app/)
 
 ---
 
@@ -100,9 +114,9 @@ Disclaimer: This software is an OSINT tool developed for strategic analysis and 
 
 <div align="center">
 
-# 🛡️ Siyasi_Istihbarat_Botu
+# 🛡️ SAVAŞ ODASI (War Room): Küresel İstihbarat & Strateji Ağı
 
-**SAVAŞ ODASI (War Room) · Küresel İstihbarat · Strateji Ağı**
+**Yapay Zeka · Llama 3.3 · Groq API · Supabase · Brevo · Streamlit**
 
 <p>
   <img src="https://img.shields.io/badge/AI-Llama%203.3-purple?style=for-the-badge" alt="AI Llama 3.3">
@@ -111,10 +125,24 @@ Disclaimer: This software is an OSINT tool developed for strategic analysis and 
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq API">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white" alt="Brevo">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+</p>
+
+<p>
+  <a href="https://siyasi-istihbarat-botu.streamlit.app/">
+    <img src="https://img.shields.io/badge/Canl%C4%B1%20Uygulama-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Canlı Uygulama">
+  </a>
   <img src="https://img.shields.io/badge/Kod-Yapay%20Zeka%20ile%20Üretilmiştir-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI Generated">
 </p>
 
 </div>
+
+---
+
+🌐 **Canlı Uygulama:** [https://siyasi-istihbarat-botu.streamlit.app/](https://siyasi-istihbarat-botu.streamlit.app/)
 
 ---
 
